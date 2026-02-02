@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramen Generator 2.0</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Ramen Generator 2.0 🍜</h1>
+    <p class="subtitle">Jouw digitale noodle bar: klik en ontvang een unieke kom ramen.</p>
+
+    <div class="controls">
+      <button id="cookBtn" class="btn">Cook my bowl!</button>
+      <button id="specialBtn" class="btn btn-ghost">Chef’s Special</button>
+    </div>
+
+    <section>
+      <h2>Jouw bowl</h2>
+      <div id="currentBowl" class="card muted">
+        Klik op <b>Cook my bowl!</b> om te beginnen.
+      </div>
+    </section>
+
+    <section class="grid">
+      <div>
+        <h2>Chef’s Special (5 bowls)</h2>
+        <div id="specialList" class="stack muted">
+          Nog geen specials… 👨‍🍳
+        </div>
+      </div>
+
+      <div>
+        <h2>Favorieten ⭐</h2>
+        <div id="favorites" class="stack muted">
+          Nog geen favorieten opgeslagen.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
